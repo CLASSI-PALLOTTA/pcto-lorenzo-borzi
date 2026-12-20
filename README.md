@@ -154,8 +154,6 @@ Si possono caricare tutti i file così come sono, senza bisogno di build.
 
 Il file `README.md` non serve al sito, ma lasciarlo non crea problemi.
 
-Quando avrai un dominio definitivo puoi aggiungere una `sitemap.xml` e la riga `Sitemap:` in `robots.txt`.
-
 ---
 
 ## 5. Personalizzare lo stile
