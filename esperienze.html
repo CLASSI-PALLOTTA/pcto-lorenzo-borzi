@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Esperienze — Lorenzo Borzì</title>
+  <meta name="description" content="Timeline delle esperienze di Lorenzo Borzì: percorso scolastico, PCTO, Erasmus+ ed esperienze lavorative.">
+  <meta name="author" content="Lorenzo Borzì">
+  <meta name="theme-color" content="#f4f4f2">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Lorenzo Borzì">
+  <meta property="og:title" content="Esperienze — Lorenzo Borzì">
+  <meta property="og:description" content="Timeline delle esperienze di Lorenzo Borzì: percorso scolastico, PCTO, Erasmus+ ed esperienze lavorative.">
+  <link rel="icon" href="immagini/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      try { t = localStorage.getItem("lb-theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      d.setAttribute("data-theme", t);
+      d.classList.add("js");
+      /* Se gli script non partono, mostra comunque i contenuti */
+      setTimeout(function () { if (!d.classList.contains("app-ready")) d.classList.remove("js"); }, 2500);
+    })();
+  </script>
+  <script defer src="src/modules/utils.js"></script>
+  <script defer src="src/modules/icons.js"></script>
+  <script defer src="src/modules/data.js"></script>
+  <script defer src="src/modules/theme.js"></script>
+  <script defer src="src/modules/ui.js"></script>
+  <script defer src="src/modules/layout.js"></script>
+  <script defer src="src/modules/filters.js"></script>
+  <script defer src="src/modules/cards.js"></script>
+  <script defer src="src/pages/experiences.js"></script>
+  <script defer src="src/app.js"></script>
+</head>
+<body data-page="esperienze">
+  <a class="skip-link" href="#main">Vai al contenuto principale</a>
+  <header class="site-header" id="site-header"></header>
+  <noscript>
+    <div class="site-alert"><div class="container">Per visualizzare i contenuti di questo sito è necessario abilitare JavaScript. Sezioni: <a href="index.html">Home</a> · <a href="chi-sono.html">Chi sono</a> · <a href="progetti.html">Progetti</a> · <a href="certificazioni.html">Certificazioni</a> · <a href="attestati.html">Attestati</a> · <a href="esperienze.html">Esperienze</a></div></div>
+  </noscript>
+
+  <main id="main" tabindex="-1">
+    <header class="page-hero">
+      <div class="container">
+        <nav aria-label="Percorso di navigazione">
+          <ol class="breadcrumb">
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Esperienze</li>
+          </ol>
+        </nav>
+        <p class="eyebrow" data-reveal>Percorso</p>
+        <h1 data-reveal>Esperienze</h1>
+        <p class="page-hero__lead" data-reveal>La timeline del mio percorso: scuola, PCTO, mobilità Erasmus+ ed eventuali esperienze lavorative.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-label="Timeline delle esperienze">
+      <div class="container" style="max-width:880px">
+        <div id="exp-toolbar">
+          <div class="toolbar" data-reveal>
+            <div class="toolbar__row">
+              <span class="field-label" id="exp-label" style="margin:0">Tipo</span>
+              <ul class="filter-chips" id="exp-filter" data-filter-group="tipo" aria-labelledby="exp-label"></ul>
+            </div>
+          </div>
+          <div class="results-bar"><p id="exp-status" role="status" aria-live="polite" style="margin:0"></p></div>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lorenzo Borzì — Portfolio personale</title>
+  <meta name="description" content="Portfolio personale di Lorenzo Borzì: profilo, progetti, certificazioni ed esperienze.">
+  <meta name="author" content="Lorenzo Borzì">
+  <meta name="theme-color" content="#f4f4f2">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Lorenzo Borzì">
+  <meta property="og:title" content="Lorenzo Borzì — Portfolio personale">
+  <meta property="og:description" content="Portfolio personale di Lorenzo Borzì: profilo, progetti, certificazioni ed esperienze.">
+  <link rel="icon" href="immagini/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      try { t = localStorage.getItem("lb-theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      d.setAttribute("data-theme", t);
+      d.classList.add("js");
+      /* Se gli script non partono, mostra comunque i contenuti */
+      setTimeout(function () { if (!d.classList.contains("app-ready")) d.classList.remove("js"); }, 2500);
+    })();
+  </script>
+  <script defer src="src/modules/utils.js"></script>
+  <script defer src="src/modules/icons.js"></script>
+  <script defer src="src/modules/data.js"></script>
+  <script defer src="src/modules/theme.js"></script>
+  <script defer src="src/modules/ui.js"></script>
+  <script defer src="src/modules/layout.js"></script>
+  <script defer src="src/modules/filters.js"></script>
+  <script defer src="src/modules/cards.js"></script>
+  <script defer src="src/pages/home.js"></script>
+  <script defer src="src/app.js"></script>
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Person", "name": "Lorenzo Borzì"}
+  </script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Vai al contenuto principale</a>
+  <header class="site-header" id="site-header"></header>
+  <noscript>
+    <div class="site-alert"><div class="container">Per visualizzare i contenuti di questo sito è necessario abilitare JavaScript. Sezioni: <a href="index.html">Home</a> · <a href="chi-sono.html">Chi sono</a> · <a href="progetti.html">Progetti</a> · <a href="certificazioni.html">Certificazioni</a> · <a href="attestati.html">Attestati</a> · <a href="esperienze.html">Esperienze</a></div></div>
+  </noscript>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div data-reveal>
+          <p class="status-pill"><span class="status-pill__dot" aria-hidden="true"></span><span id="hero-status">Portfolio personale</span></p>
+          <h1 class="hero__title" id="hero-title">Lorenzo Borzì<span class="accent">.</span></h1>
+          <p class="hero__role" id="hero-role"></p>
+          <p class="hero__intro" id="hero-intro"></p>
+          <div class="btn-row">
+            <!-- From Uiverse.io by nathAd17 - https://uiverse.io/nathAd17/heavy-warthog-57
+                 MIT License, Copyright (c) nathAd17 (nathan ady) -->
+            <a class="explore-btn" href="progetti.html">
+              Scopri i progetti
+              <svg class="explore-btn__icon" viewBox="0 0 16 19" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 18C7 18.5523 7.44772 19 8 19C8.55228 19 9 18.5523 9 18H7ZM8.70711 0.292893C8.31658 -0.0976311 7.68342 -0.0976311 7.29289 0.292893L0.928932 6.65685C0.538408 7.04738 0.538408 7.68054 0.928932 8.07107C1.31946 8.46159 1.95262 8.46159 2.34315 8.07107L8 2.41421L13.6569 8.07107C14.0474 8.46159 14.6805 8.46159 15.0711 8.07107C15.4616 7.68054 15.4616 7.04738 15.0711 6.65685L8.70711 0.292893ZM9 18L9 1H7L7 18H9Z"/></svg>
+            </a>
+            <a class="btn btn--secondary" href="chi-sono.html">Chi sono</a>
+            <!-- From Uiverse.io by vinodjangid07 - https://uiverse.io/vinodjangid07/wonderful-squid-57
+                 MIT License, Copyright (c) vinodjangid07 (Vinod Jangid) -->
+            <a class="dl-btn" href="documenti/cv/Borzi_Lorenzo_CV.pdf" download target="_blank" rel="noopener" data-cv-link aria-label="Scarica il CV">
+              <svg class="dl-btn__icon" viewBox="0 0 384 512" aria-hidden="true" focusable="false"><path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/></svg>
+              <span class="dl-btn__tray" aria-hidden="true"></span>
+              <span class="dl-btn__tooltip" aria-hidden="true">Scarica il CV</span>
+            </a>
+          </div>
+        </div>
+        <aside class="profile-card" data-reveal style="--reveal-delay:120ms" aria-label="Profilo in breve">
+          <div class="profile-card__photo" id="hero-photo"></div>
+          <dl class="facts" id="hero-facts"></dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="explore-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">Esplora</p>
+            <h2 id="explore-title">Il portfolio in breve</h2>
+            <p>Tutto il mio percorso, organizzato per sezioni: dal profilo personale ai documenti utili per la maturità.</p>
+          </div>
+        </div>
+        <div class="bento">
+          <article class="card card--interactive bento__item bento__item--wide" data-reveal style="--reveal-delay:0ms">
+            <div class="card__body">
+              <div class="bento__top"><span class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span></div>
+              <div class="bento__bottom">
+                <div>
+                  <h3 class="card__title"><a class="stretched" href="chi-sono.html">Chi sono</a></h3>
+                  <p class="card__text" style="margin-top:var(--sp-1)">Profilo, formazione, competenze, obiettivi e curriculum.</p>
+                </div>
+                <span class="bento__arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--interactive bento__item bento__item--wide" data-reveal style="--reveal-delay:60ms">
+            <div class="card__body">
+              <div class="bento__top"><span class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h5l2 2h9a1 1 0 0 1 1 1v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1Z"/></svg></span><span class="bento__count" data-count="progetti"></span></div>
+              <div class="bento__bottom">
+                <div>
+                  <h3 class="card__title"><a class="stretched" href="progetti.html">Progetti</a></h3>
+                  <p class="card__text" style="margin-top:var(--sp-1)">Archivio dei lavori con descrizioni, obiettivi, immagini e allegati.</p>
+                </div>
+                <span class="bento__arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--interactive bento__item" data-reveal style="--reveal-delay:120ms">
+            <div class="card__body">
+              <div class="bento__top"><span class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg></span><span class="bento__count" data-count="certificazioni"></span></div>
+              <div class="bento__bottom">
+                <div>
+                  <h3 class="card__title"><a class="stretched" href="certificazioni.html">Certificazioni</a></h3>
+                  <p class="card__text" style="margin-top:var(--sp-1)">Certificazioni ufficiali consultabili in PDF.</p>
+                </div>
+                <span class="bento__arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--interactive bento__item" data-reveal style="--reveal-delay:180ms">
+            <div class="card__body">
+              <div class="bento__top"><span class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h6"/></svg></span><span class="bento__count" data-count="attestati"></span></div>
+              <div class="bento__bottom">
+                <div>
+                  <h3 class="card__title"><a class="stretched" href="attestati.html">Attestati</a></h3>
+                  <p class="card__text" style="margin-top:var(--sp-1)">Corsi e competizioni, con la foto di ogni attestato.</p>
+                </div>
+                <span class="bento__arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </div>
+            </div>
+          </article>
+          <article class="card card--interactive bento__item" data-reveal style="--reveal-delay:240ms">
+            <div class="card__body">
+              <div class="bento__top"><span class="card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><span class="bento__count" data-count="esperienze"></span></div>
+              <div class="bento__bottom">
+                <div>
+                  <h3 class="card__title"><a class="stretched" href="esperienze.html">Esperienze</a></h3>
+                  <p class="card__text" style="margin-top:var(--sp-1)">Scuola, PCTO, Erasmus+ ed esperienze di lavoro.</p>
+                </div>
+                <span class="bento__arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">Progetti</p>
+            <h2 id="featured-title">Progetti in evidenza</h2>
+            <p>Una selezione dei lavori più significativi.</p>
+          </div>
+          <a class="link-arrow" href="progetti.html">Tutti i progetti <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="grid grid--3" id="featured-projects"><div class="skeleton" aria-hidden="true"></div><div class="skeleton" aria-hidden="true"></div><div class="skeleton" aria-hidden="true"></div></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="path-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">Percorso</p>
+            <h2 id="path-title">Esperienze recenti</h2>
+            <p>Le ultime tappe del mio percorso scolastico e formativo.</p>
+          </div>
+          <a class="link-arrow" href="esperienze.html">Tutta la timeline <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <ol class="timeline" id="recent-experiences"></ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2 id="cta-title">Vuoi conoscermi meglio?</h2>
+            <p>Scarica il curriculum oppure scopri come contattarmi.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="documenti/cv/Borzi_Lorenzo_CV.pdf" download target="_blank" rel="noopener" data-cv-link><svg class="icon icon--down" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Scarica il CV</a>
+            <!-- From Uiverse.io by cssbuttons-io - https://uiverse.io/cssbuttons-io/calm-tiger-42
+                 MIT License, Copyright (c) cssbuttons-io (cssbuttons.io) -->
+            <a class="touch-btn" id="cta-contact" href="chi-sono.html#contatti"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Contatti</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+</body>
+</html>

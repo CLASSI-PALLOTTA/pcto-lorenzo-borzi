@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pagina non trovata — Lorenzo Borzì</title>
+  <meta name="description" content="La pagina richiesta non esiste.">
+  <meta name="author" content="Lorenzo Borzì">
+  <meta name="theme-color" content="#f4f4f2">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Lorenzo Borzì">
+  <meta property="og:title" content="Pagina non trovata — Lorenzo Borzì">
+  <meta property="og:description" content="La pagina richiesta non esiste.">
+  <link rel="icon" href="immagini/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      try { t = localStorage.getItem("lb-theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      d.setAttribute("data-theme", t);
+      d.classList.add("js");
+      /* Se gli script non partono, mostra comunque i contenuti */
+      setTimeout(function () { if (!d.classList.contains("app-ready")) d.classList.remove("js"); }, 2500);
+    })();
+  </script>
+  <script defer src="src/modules/utils.js"></script>
+  <script defer src="src/modules/icons.js"></script>
+  <script defer src="src/modules/data.js"></script>
+  <script defer src="src/modules/theme.js"></script>
+  <script defer src="src/modules/ui.js"></script>
+  <script defer src="src/modules/layout.js"></script>
+  <script defer src="src/modules/filters.js"></script>
+  <script defer src="src/modules/cards.js"></script>
+  <script defer src="src/app.js"></script>
+  <meta name="robots" content="noindex">
+</head>
+<body data-page="404">
+  <a class="skip-link" href="#main">Vai al contenuto principale</a>
+  <header class="site-header" id="site-header"></header>
+  <noscript>
+    <div class="site-alert"><div class="container">Per visualizzare i contenuti di questo sito è necessario abilitare JavaScript. Sezioni: <a href="index.html">Home</a> · <a href="chi-sono.html">Chi sono</a> · <a href="progetti.html">Progetti</a> · <a href="certificazioni.html">Certificazioni</a> · <a href="attestati.html">Attestati</a> · <a href="esperienze.html">Esperienze</a></div></div>
+  </noscript>
+
+  <main id="main" tabindex="-1">
+    <section class="container not-found">
+      <div>
+        <!-- From Uiverse.io by satyamchaudharydev - https://uiverse.io/satyamchaudharydev/quick-chicken-50
+             MIT License, Copyright (c) satyamchaudharydev (satyam) -->
+        <p class="not-found__code stroke-text" aria-hidden="true">
+          <span>&nbsp;404&nbsp;</span><span class="stroke-text__hover">&nbsp;404&nbsp;</span>
+        </p>
+        <h1>Pagina non trovata</h1>
+        <p class="page-hero__lead" style="margin-inline:auto">La pagina che cerchi non esiste o è stata spostata.</p>
+        <div class="btn-row" style="justify-content:center;margin-top:var(--sp-6)">
+          <a class="btn btn--primary" href="index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8M5 9.5V20h14V9.5"/></svg>Torna alla Home</a>
+          <a class="btn btn--secondary" href="progetti.html">Vai ai progetti</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+</body>
+</html>

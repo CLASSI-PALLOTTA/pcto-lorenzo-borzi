@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attestati — Lorenzo Borzì</title>
+  <meta name="description" content="Attestati di corsi e competizioni di Lorenzo Borzì, con le foto dei documenti.">
+  <meta name="author" content="Lorenzo Borzì">
+  <meta name="theme-color" content="#f4f4f2">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Lorenzo Borzì">
+  <meta property="og:title" content="Attestati — Lorenzo Borzì">
+  <meta property="og:description" content="Attestati di corsi e competizioni di Lorenzo Borzì, con le foto dei documenti.">
+  <link rel="icon" href="immagini/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      try { t = localStorage.getItem("lb-theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      d.setAttribute("data-theme", t);
+      d.classList.add("js");
+      /* Se gli script non partono, mostra comunque i contenuti */
+      setTimeout(function () { if (!d.classList.contains("app-ready")) d.classList.remove("js"); }, 2500);
+    })();
+  </script>
+  <script defer src="src/modules/utils.js"></script>
+  <script defer src="src/modules/icons.js"></script>
+  <script defer src="src/modules/data.js"></script>
+  <script defer src="src/modules/theme.js"></script>
+  <script defer src="src/modules/ui.js"></script>
+  <script defer src="src/modules/layout.js"></script>
+  <script defer src="src/modules/filters.js"></script>
+  <script defer src="src/modules/cards.js"></script>
+  <script defer src="src/pages/certifications.js"></script>
+  <script defer src="src/app.js"></script>
+</head>
+<body data-page="attestati">
+  <a class="skip-link" href="#main">Vai al contenuto principale</a>
+  <header class="site-header" id="site-header"></header>
+  <noscript>
+    <div class="site-alert"><div class="container">Per visualizzare i contenuti di questo sito è necessario abilitare JavaScript. Sezioni: <a href="index.html">Home</a> · <a href="chi-sono.html">Chi sono</a> · <a href="progetti.html">Progetti</a> · <a href="certificazioni.html">Certificazioni</a> · <a href="attestati.html">Attestati</a> · <a href="esperienze.html">Esperienze</a></div></div>
+  </noscript>
+
+  <main id="main" tabindex="-1">
+    <header class="page-hero">
+      <div class="container">
+        <nav aria-label="Percorso di navigazione">
+          <ol class="breadcrumb">
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Attestati</li>
+          </ol>
+        </nav>
+        <p class="eyebrow" data-reveal>Documenti</p>
+        <h1 data-reveal>Attestati</h1>
+        <p class="page-hero__lead" data-reveal>Attestati di corsi, progetti e competizioni a cui ho partecipato. Tocca una foto per ingrandirla.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-label="Elenco degli attestati">
+      <div class="container">
+        <div id="cert-toolbar">
+          <form class="toolbar" role="search" aria-label="Cerca tra gli attestati" data-reveal>
+            <div class="toolbar__row">
+            <div class="search">
+              <label class="visually-hidden" for="cert-q">Cerca tra gli attestati</label>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input class="input" type="search" id="cert-q" name="q" placeholder="Cerca per nome, ente o ambito…" autocomplete="off" enterkeyhint="search">
+            </div>
+            <div class="select-wrap">
+              <label class="visually-hidden" for="cert-anno">Filtra per anno</label>
+              <select class="select" id="cert-anno" name="anno"></select>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+            </div>
+            </div>
+          </form>
+          <div class="results-bar">
+          <p id="cert-status" role="status" aria-live="polite" style="margin:0"></p>
+          <button class="btn btn--ghost btn--sm" type="button" id="cert-reset" data-filter-reset hidden>Azzera filtri</button>
+        </div>
+        </div>
+        <div class="grid grid--3" id="cert-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+</body>
+</html>

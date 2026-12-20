@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chi sono — Lorenzo Borzì</title>
+  <meta name="description" content="Profilo di Lorenzo Borzì: formazione, competenze, lingue, obiettivi e curriculum vitae scaricabile.">
+  <meta name="author" content="Lorenzo Borzì">
+  <meta name="theme-color" content="#f4f4f2">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Lorenzo Borzì">
+  <meta property="og:title" content="Chi sono — Lorenzo Borzì">
+  <meta property="og:description" content="Profilo di Lorenzo Borzì: formazione, competenze, lingue, obiettivi e curriculum vitae scaricabile.">
+  <link rel="icon" href="immagini/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      try { t = localStorage.getItem("lb-theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      d.setAttribute("data-theme", t);
+      d.classList.add("js");
+      /* Se gli script non partono, mostra comunque i contenuti */
+      setTimeout(function () { if (!d.classList.contains("app-ready")) d.classList.remove("js"); }, 2500);
+    })();
+  </script>
+  <script defer src="src/modules/utils.js"></script>
+  <script defer src="src/modules/icons.js"></script>
+  <script defer src="src/modules/data.js"></script>
+  <script defer src="src/modules/theme.js"></script>
+  <script defer src="src/modules/ui.js"></script>
+  <script defer src="src/modules/layout.js"></script>
+  <script defer src="src/modules/filters.js"></script>
+  <script defer src="src/modules/cards.js"></script>
+  <script defer src="src/pages/about.js"></script>
+  <script defer src="src/app.js"></script>
+</head>
+<body data-page="chi-sono">
+  <a class="skip-link" href="#main">Vai al contenuto principale</a>
+  <header class="site-header" id="site-header"></header>
+  <noscript>
+    <div class="site-alert"><div class="container">Per visualizzare i contenuti di questo sito è necessario abilitare JavaScript. Sezioni: <a href="index.html">Home</a> · <a href="chi-sono.html">Chi sono</a> · <a href="progetti.html">Progetti</a> · <a href="certificazioni.html">Certificazioni</a> · <a href="attestati.html">Attestati</a> · <a href="esperienze.html">Esperienze</a></div></div>
+  </noscript>
+
+  <main id="main" tabindex="-1">
+    <header class="page-hero">
+      <div class="container">
+        <nav aria-label="Percorso di navigazione">
+          <ol class="breadcrumb">
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Chi sono</li>
+          </ol>
+        </nav>
+        <p class="eyebrow" data-reveal>Chi sono</p>
+        <h1 data-reveal>Profilo e percorso</h1>
+        <p class="page-hero__lead" data-reveal>Chi sono, cosa ho studiato, cosa so fare e dove voglio arrivare.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="profile-title">
+      <div class="container about-grid">
+        <div data-reveal>
+          <h2 id="profile-title">Profilo</h2>
+          <div class="prose" id="about-bio"></div>
+          <div style="margin-top:var(--sp-6)">
+            <h3>Interessi</h3>
+            <div id="about-interests"></div>
+          </div>
+        </div>
+        <aside class="profile-card" data-reveal style="--reveal-delay:100ms" aria-label="Dati principali">
+          <div class="profile-card__photo" id="about-photo"></div>
+          <p class="about-role" id="about-role"></p>
+          <dl class="facts" id="about-facts"></dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Contatti, curriculum e lingue">
+      <div class="container grid grid--3">
+        <article class="card" id="contatti" data-reveal>
+          <div class="card__body">
+            <h2 class="card__title">Contatti</h2>
+            <div id="about-contacts"></div>
+          </div>
+        </article>
+        <article class="card cv-card" id="cv" data-reveal style="--reveal-delay:60ms">
+          <div class="card__body">
+            <h2 class="card__title">Curriculum vitae</h2>
+            <p id="cv-text"></p>
+            <p id="cv-updated" style="font-size:var(--fs-xs)"></p>
+            <div class="btn-row" id="cv-actions"></div>
+          </div>
+        </article>
+        <article class="card" data-reveal style="--reveal-delay:120ms">
+          <div class="card__body">
+            <h2 class="card__title">Lingue</h2>
+            <div id="about-languages"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="edu-title">
+      <div class="container">
+        <div class="section-head" data-reveal><div><p class="eyebrow">Formazione</p><h2 id="edu-title">Percorso di studi</h2></div></div>
+        <div class="grid" id="about-education"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head" data-reveal><div><p class="eyebrow">Competenze</p><h2 id="skills-title">Cosa so fare</h2></div></div>
+        <div class="grid grid--3" id="about-skills"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="goals-title">
+      <div class="container">
+        <div class="section-head" data-reveal><div><p class="eyebrow">Obiettivi</p><h2 id="goals-title">Dove voglio arrivare</h2></div></div>
+        <div class="grid grid--2" id="about-goals"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+</body>
+</html>
