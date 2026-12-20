@@ -1,6 +1,7 @@
 # Portfolio — Lorenzo Borzì
 
 Sito portfolio personale statico (HTML, CSS e JavaScript vanilla, senza framework, backend o database).
+Sito online: https://classi-pallotta.github.io/pcto-lorenzo-borzi/
 Tutti i contenuti sono nei file della cartella `data/` (scritti in formato JSON); documenti e immagini sono in `documenti/` e `immagini/`.
 
 ---
